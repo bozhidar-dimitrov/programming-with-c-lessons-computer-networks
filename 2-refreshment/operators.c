@@ -32,6 +32,31 @@ int main(void) {
     int g3 = a3 != b3;
     int h3 = a3 == b3;
 
+    //Arithmetic-assignement operators
+    int a4 = 5;
+    int b4 = 6;
+    a4 += 7; //a4 = a4 + 7
+    a4 -= 8; //a4 = a4 - 8
+    a4 *= 9; //a4 = a4 * 9
+    a4 /= 10; //a4 = a4 / 10
+    a4 %= 4; //a4 = a4 % 4;
+
+    //Incremental operators
+    int a5 = 7;
+    a5++; //a5 = a5 + 1 или a5 += 1;
+    ++a5; //a5 = a5 + 1 или a5 += 1;
+
+    int b5 = 5;
+    int c5 = b5++;
+    printf("B5: %d, C5: %d \n", b5, c5);
+
+    int d5 = 5;
+    int e5 = ++d5;
+    printf("D5: %d, E5: %d \n", d5, e5);
+
+    int f5 = 5;
+    f5--;   //f5 = f5 - 1; f5 -= 1;
+    --f5;   //f5 = f5 - 1; f5 -= 1;
 
     return 0;
 }
