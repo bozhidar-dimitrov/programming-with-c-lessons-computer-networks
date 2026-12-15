@@ -1,9 +1,12 @@
 #include <stdio.h>
-#include "person.h"
+#include "student.h"
+#include "teacher.h"
 
 int main(void) {
 
-    struct Person ivan;
+    Person ivan;
+    Student georgi;
+    Teacher teacher;
 
     return 0;
 }

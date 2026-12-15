@@ -1,13 +1,16 @@
+//Header Guard
+#ifndef PERSON_H_
+#define PERSON_H_
 
 //macro definiton: allowed
 #define MAX_NAME_LENGTH 40
 
 //struct declaration: allowed
-struct Person {
+typedef struct  {
     char firstName[MAX_NAME_LENGTH + 1];
     char middleName[MAX_NAME_LENGTH + 1];
     char surname[MAX_NAME_LENGTH + 1];
-};
+} Person;
 
 //Function declaration: allowed
 int sum(int a, int b);
@@ -25,3 +28,4 @@ typedef long myLong;
 
 //Variable definition: not allowed;
 // int b = 5;
+#endif
